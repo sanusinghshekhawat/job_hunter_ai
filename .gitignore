@@ -1,0 +1,72 @@
+# ==========================
+# PERSONAL / SENSITIVE FILES
+# ==========================
+
+config.json
+my_resume.pdf
+job_results.csv
+*.env
+
+# API keys (if ever used)
+.env
+secrets.json
+
+# ==========================
+# PYTHON
+# ==========================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.cache
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ==========================
+# PLAYWRIGHT
+# ==========================
+
+playwright-report/
+test-results/
+
+# ==========================
+# OS FILES
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# EDITORS
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# LOG FILES
+# ==========================
+
+*.log
+
+# ==========================
+# BUILD FILES
+# ==========================
+
+dist/
+build/
+
+# ==========================
+# OPTIONAL FUTURE FILES
+# ==========================
+
+applied_jobs.csv
+seen_jobs.json
+resume_analysis.json
